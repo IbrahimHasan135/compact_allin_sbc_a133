@@ -1,0 +1,3550 @@
+{
+    "version": "2.0.0",
+    "projectId": "c523e7a1a76d4e44db15ef20e18a021fd64814346e5eea108d8a223a8ebc3ea8",
+    "components": {
+        "gge1": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "d634fca1e6ae65c5",
+                "Footprint": "307db6c4ebc9983a",
+                "PCB Layer": "Default",
+                "Symbol": "83b901fcfbc614db",
+                "Designator": "U2",
+                "Unique ID": "gge1",
+                "Relevance": "[]",
+                "Name": "={Manufacturer Part}",
+                "Multi-Part Group": "",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I20",
+                "LCSC Part Name": "Allwinner A133",
+                "Supplier Part": "C2997892",
+                "Manufacturer": "Allwinner(全志)",
+                "Manufacturer Part": "A133",
+                "Supplier Footprint": "LFBGA-346",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/A133/3470758.html",
+                "Supplier": "LCSC",
+                "3D Model": "6b09080cfde0465aa23138c5c15356f3|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "LFBGA-346_L12.0-W12.0-P0.50-TL_ALLWINNER_A133",
+                "3D Model Transform": "472.44,472.44,0,0,0,0,0,0,0",
+                "CPU Core": "ARM Cortex-A53",
+                "CPU Maximum Speed": "1.5GHz",
+                "Core Size": "64 Bit",
+                "Program Memory Type": "-",
+                "RAM Size": "4GB",
+                "Oscillator Type": "Built-in+External",
+                "Description": "CPU Core:ARM Cortex-A53 CPU Maximum Speed:1.5GHz Core Size:64 Bit Program Memory Type:- RAM Size:4GB Oscillator Type:Built-in+External ",
+                "DeviceName": "A133",
+                "FootprintName": "LFBGA-346_L12.0-W12.0-P0.50-TL_ALLWINNER_A133"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "AA17": {
+                    "name": "SA0",
+                    "number": "AA17",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AA17"
+                    }
+                },
+                "AB13": {
+                    "name": "SA1",
+                    "number": "AB13",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AB13"
+                    }
+                },
+                "AA12": {
+                    "name": "SA2",
+                    "number": "AA12",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AA12"
+                    }
+                },
+                "U15": {
+                    "name": "SA3",
+                    "number": "U15",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "U15"
+                    }
+                },
+                "U13": {
+                    "name": "SA4",
+                    "number": "U13",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "U13"
+                    }
+                },
+                "W13": {
+                    "name": "SA5",
+                    "number": "W13",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "W13"
+                    }
+                },
+                "Y13": {
+                    "name": "SA6",
+                    "number": "Y13",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "Y13"
+                    }
+                },
+                "W17": {
+                    "name": "SA7",
+                    "number": "W17",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "W17"
+                    }
+                },
+                "AB18": {
+                    "name": "SA8",
+                    "number": "AB18",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AB18"
+                    }
+                },
+                "AA19": {
+                    "name": "SA9",
+                    "number": "AA19",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AA19"
+                    }
+                },
+                "AC17": {
+                    "name": "SA10",
+                    "number": "AC17",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AC17"
+                    }
+                },
+                "AC19": {
+                    "name": "SA11",
+                    "number": "AC19",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AC19"
+                    }
+                },
+                "Y17": {
+                    "name": "SA12",
+                    "number": "Y17",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "Y17"
+                    }
+                },
+                "AB16": {
+                    "name": "SA13",
+                    "number": "AB16",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AB16"
+                    }
+                },
+                "AC13": {
+                    "name": "SA14",
+                    "number": "AC13",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AC13"
+                    }
+                },
+                "AB12": {
+                    "name": "SA15",
+                    "number": "AB12",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AB12"
+                    }
+                },
+                "AB15": {
+                    "name": "SA16",
+                    "number": "AB15",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AB15"
+                    }
+                },
+                "Y7": {
+                    "name": "SDQ0",
+                    "number": "Y7",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "Y7"
+                    }
+                },
+                "V7": {
+                    "name": "SDQ1",
+                    "number": "V7",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "V7"
+                    }
+                },
+                "Y5": {
+                    "name": "SDQ2",
+                    "number": "Y5",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "Y5"
+                    }
+                },
+                "W7": {
+                    "name": "SDQ3",
+                    "number": "W7",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "W7"
+                    }
+                },
+                "W1": {
+                    "name": "SDQ4",
+                    "number": "W1",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "W1"
+                    }
+                },
+                "W4": {
+                    "name": "SDQ5",
+                    "number": "W4",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "W4"
+                    }
+                },
+                "W2": {
+                    "name": "SDQ6",
+                    "number": "W2",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "W2"
+                    }
+                },
+                "W3": {
+                    "name": "SDQ7",
+                    "number": "W3",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "W3"
+                    }
+                },
+                "AA1": {
+                    "name": "SDQ8",
+                    "number": "AA1",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AA1"
+                    }
+                },
+                "AB4": {
+                    "name": "SDQ9",
+                    "number": "AB4",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AB4"
+                    }
+                },
+                "AB1": {
+                    "name": "SDQ10",
+                    "number": "AB1",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AB1"
+                    }
+                },
+                "AB3": {
+                    "name": "SDQ11",
+                    "number": "AB3",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AB3"
+                    }
+                },
+                "AC3": {
+                    "name": "SDQ12",
+                    "number": "AC3",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AC3"
+                    }
+                },
+                "AA4": {
+                    "name": "SDQ13",
+                    "number": "AA4",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AA4"
+                    }
+                },
+                "AA3": {
+                    "name": "SDQ14",
+                    "number": "AA3",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AA3"
+                    }
+                },
+                "AA2": {
+                    "name": "SDQ15",
+                    "number": "AA2",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AA2"
+                    }
+                },
+                "AC9": {
+                    "name": "SDQ16",
+                    "number": "AC9",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AC9"
+                    }
+                },
+                "AB9": {
+                    "name": "SDQ17",
+                    "number": "AB9",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AB9"
+                    }
+                },
+                "AA8": {
+                    "name": "SDQ18",
+                    "number": "AA8",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AA8"
+                    }
+                },
+                "AB8": {
+                    "name": "SDQ19",
+                    "number": "AB8",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AB8"
+                    }
+                },
+                "AC5": {
+                    "name": "SDQ20",
+                    "number": "AC5",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AC5"
+                    }
+                },
+                "AB5": {
+                    "name": "SDQ21",
+                    "number": "AB5",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AB5"
+                    }
+                },
+                "AA6": {
+                    "name": "SDQ22",
+                    "number": "AA6",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AA6"
+                    }
+                },
+                "AB6": {
+                    "name": "SDQ23",
+                    "number": "AB6",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AB6"
+                    }
+                },
+                "Y11": {
+                    "name": "SDQ24",
+                    "number": "Y11",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "Y11"
+                    }
+                },
+                "W9": {
+                    "name": "SDQ25",
+                    "number": "W9",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "W9"
+                    }
+                },
+                "V9": {
+                    "name": "SDQ26",
+                    "number": "V9",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "V9"
+                    }
+                },
+                "Y9": {
+                    "name": "SDQ27",
+                    "number": "Y9",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "Y9"
+                    }
+                },
+                "AC11": {
+                    "name": "SDQ28",
+                    "number": "AC11",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AC11"
+                    }
+                },
+                "W11": {
+                    "name": "SDQ29",
+                    "number": "W11",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "W11"
+                    }
+                },
+                "AB11": {
+                    "name": "SDQ30",
+                    "number": "AB11",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AB11"
+                    }
+                },
+                "V11": {
+                    "name": "SDQ31",
+                    "number": "V11",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "V11"
+                    }
+                },
+                "U7": {
+                    "name": "SDQM0",
+                    "number": "U7",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "U7"
+                    }
+                },
+                "AA5": {
+                    "name": "SDQM1",
+                    "number": "AA5",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AA5"
+                    }
+                },
+                "AA9": {
+                    "name": "SDQM2",
+                    "number": "AA9",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AA9"
+                    }
+                },
+                "U11": {
+                    "name": "SDQM3",
+                    "number": "U11",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "U11"
+                    }
+                },
+                "Y2": {
+                    "name": "SDQS0P",
+                    "number": "Y2",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "Y2"
+                    }
+                },
+                "AB2": {
+                    "name": "SDQS1P",
+                    "number": "AB2",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AB2"
+                    }
+                },
+                "AB7": {
+                    "name": "SDQS2P",
+                    "number": "AB7",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AB7"
+                    }
+                },
+                "AB10": {
+                    "name": "SDQS3P",
+                    "number": "AB10",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AB10"
+                    }
+                },
+                "Y3": {
+                    "name": "SDQS0N",
+                    "number": "Y3",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "Y3"
+                    }
+                },
+                "AC2": {
+                    "name": "SDQS1N",
+                    "number": "AC2",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AC2"
+                    }
+                },
+                "AC7": {
+                    "name": "SDQS2N",
+                    "number": "AC7",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AC7"
+                    }
+                },
+                "AA10": {
+                    "name": "SDQS3N",
+                    "number": "AA10",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AA10"
+                    }
+                },
+                "AA20": {
+                    "name": "SACT",
+                    "number": "AA20",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AA20"
+                    }
+                },
+                "W15": {
+                    "name": "SBA0",
+                    "number": "W15",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "W15"
+                    }
+                },
+                "Y15": {
+                    "name": "SBA1",
+                    "number": "Y15",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "Y15"
+                    }
+                },
+                "AB17": {
+                    "name": "SBG0",
+                    "number": "AB17",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AB17"
+                    }
+                },
+                "AB20": {
+                    "name": "SBG1",
+                    "number": "AB20",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AB20"
+                    }
+                },
+                "AA14": {
+                    "name": "SCKP",
+                    "number": "AA14",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AA14"
+                    }
+                },
+                "AB14": {
+                    "name": "SCKN",
+                    "number": "AB14",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AB14"
+                    }
+                },
+                "AA16": {
+                    "name": "SCKE0",
+                    "number": "AA16",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AA16"
+                    }
+                },
+                "AA15": {
+                    "name": "SCKE1",
+                    "number": "AA15",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AA15"
+                    }
+                },
+                "AC15": {
+                    "name": "SCS0",
+                    "number": "AC15",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AC15"
+                    }
+                },
+                "AB19": {
+                    "name": "SCS1",
+                    "number": "AB19",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AB19"
+                    }
+                },
+                "AA21": {
+                    "name": "SODT0",
+                    "number": "AA21",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AA21"
+                    }
+                },
+                "AC21": {
+                    "name": "SODT1",
+                    "number": "AC21",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AC21"
+                    }
+                },
+                "U17": {
+                    "name": "SRST",
+                    "number": "U17",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "U17"
+                    }
+                },
+                "Y19": {
+                    "name": "SZQ",
+                    "number": "Y19",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "Y19"
+                    }
+                },
+                "R9": {
+                    "name": "VCC_DRAM",
+                    "number": "R9",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "R9"
+                    }
+                },
+                "R10": {
+                    "name": "VCC_DRAM",
+                    "number": "R10",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "R10"
+                    }
+                },
+                "R11": {
+                    "name": "VCC_DRAM",
+                    "number": "R11",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "R11"
+                    }
+                },
+                "R12": {
+                    "name": "VCC_DRAM",
+                    "number": "R12",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "R12"
+                    }
+                },
+                "R13": {
+                    "name": "VCC_DRAM",
+                    "number": "R13",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "R13"
+                    }
+                },
+                "R14": {
+                    "name": "VCC_DRAM",
+                    "number": "R14",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "R14"
+                    }
+                },
+                "R15": {
+                    "name": "VDD18_DRAM",
+                    "number": "R15",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "R15"
+                    }
+                },
+                "E5": {
+                    "name": "PB0",
+                    "number": "E5",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "E5"
+                    }
+                },
+                "D4": {
+                    "name": "PB1",
+                    "number": "D4",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "D4"
+                    }
+                },
+                "G4": {
+                    "name": "PB2",
+                    "number": "G4",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "G4"
+                    }
+                },
+                "D5": {
+                    "name": "PB3",
+                    "number": "D5",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "D5"
+                    }
+                },
+                "D3": {
+                    "name": "PB4",
+                    "number": "D3",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "D3"
+                    }
+                },
+                "D2": {
+                    "name": "PB5",
+                    "number": "D2",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "D2"
+                    }
+                },
+                "E3": {
+                    "name": "PB6",
+                    "number": "E3",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "E3"
+                    }
+                },
+                "E2": {
+                    "name": "PB7",
+                    "number": "E2",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "E2"
+                    }
+                },
+                "E1": {
+                    "name": "PB8",
+                    "number": "E1",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "E1"
+                    }
+                },
+                "F2": {
+                    "name": "PB9",
+                    "number": "F2",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "F2"
+                    }
+                },
+                "F3": {
+                    "name": "PB10",
+                    "number": "F3",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "F3"
+                    }
+                },
+                "N19": {
+                    "name": "PC0",
+                    "number": "N19",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "N19"
+                    }
+                },
+                "P22": {
+                    "name": "PC1",
+                    "number": "P22",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "P22"
+                    }
+                },
+                "M21": {
+                    "name": "PC2",
+                    "number": "M21",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "M21"
+                    }
+                },
+                "M22": {
+                    "name": "PC3",
+                    "number": "M22",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "M22"
+                    }
+                },
+                "L23": {
+                    "name": "PC4",
+                    "number": "L23",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "L23"
+                    }
+                },
+                "N23": {
+                    "name": "PC5",
+                    "number": "N23",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "N23"
+                    }
+                },
+                "L22": {
+                    "name": "PC6",
+                    "number": "L22",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "L22"
+                    }
+                },
+                "N20": {
+                    "name": "PC7",
+                    "number": "N20",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "N20"
+                    }
+                },
+                "P21": {
+                    "name": "PC8",
+                    "number": "P21",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "P21"
+                    }
+                },
+                "N21": {
+                    "name": "PC9",
+                    "number": "N21",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "N21"
+                    }
+                },
+                "K22": {
+                    "name": "PC10",
+                    "number": "K22",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "K22"
+                    }
+                },
+                "J22": {
+                    "name": "PC11",
+                    "number": "J22",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "J22"
+                    }
+                },
+                "L19": {
+                    "name": "PC12",
+                    "number": "L19",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "L19"
+                    }
+                },
+                "L21": {
+                    "name": "PC13",
+                    "number": "L21",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "L21"
+                    }
+                },
+                "K21": {
+                    "name": "PC14",
+                    "number": "K21",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "K21"
+                    }
+                },
+                "J23": {
+                    "name": "PC15",
+                    "number": "J23",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "J23"
+                    }
+                },
+                "L20": {
+                    "name": "PC16",
+                    "number": "L20",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "L20"
+                    }
+                },
+                "L18": {
+                    "name": "VCC_PC",
+                    "number": "L18",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "L18"
+                    }
+                },
+                "V22": {
+                    "name": "PD0",
+                    "number": "V22",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "V22"
+                    }
+                },
+                "V23": {
+                    "name": "PD1",
+                    "number": "V23",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "V23"
+                    }
+                },
+                "W22": {
+                    "name": "PD2",
+                    "number": "W22",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "W22"
+                    }
+                },
+                "W23": {
+                    "name": "PD3",
+                    "number": "W23",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "W23"
+                    }
+                },
+                "AA22": {
+                    "name": "PD4",
+                    "number": "AA22",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AA22"
+                    }
+                },
+                "AA23": {
+                    "name": "PD5",
+                    "number": "AA23",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AA23"
+                    }
+                },
+                "Y22": {
+                    "name": "PD6",
+                    "number": "Y22",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "Y22"
+                    }
+                },
+                "Y23": {
+                    "name": "PD7",
+                    "number": "Y23",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "Y23"
+                    }
+                },
+                "AB22": {
+                    "name": "PD8",
+                    "number": "AB22",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AB22"
+                    }
+                },
+                "AB23": {
+                    "name": "PD9",
+                    "number": "AB23",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AB23"
+                    }
+                },
+                "R22": {
+                    "name": "PD10",
+                    "number": "R22",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "R22"
+                    }
+                },
+                "R23": {
+                    "name": "PD11",
+                    "number": "R23",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "R23"
+                    }
+                },
+                "T21": {
+                    "name": "PD12",
+                    "number": "T21",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "T21"
+                    }
+                },
+                "T22": {
+                    "name": "PD13",
+                    "number": "T22",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "T22"
+                    }
+                },
+                "U22": {
+                    "name": "PD14",
+                    "number": "U22",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "U22"
+                    }
+                },
+                "U23": {
+                    "name": "PD15",
+                    "number": "U23",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "U23"
+                    }
+                },
+                "U21": {
+                    "name": "PD16",
+                    "number": "U21",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "U21"
+                    }
+                },
+                "U20": {
+                    "name": "PD17",
+                    "number": "U20",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "U20"
+                    }
+                },
+                "W21": {
+                    "name": "PD18",
+                    "number": "W21",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "W21"
+                    }
+                },
+                "W20": {
+                    "name": "PD19",
+                    "number": "W20",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "W20"
+                    }
+                },
+                "U19": {
+                    "name": "PD20",
+                    "number": "U19",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "U19"
+                    }
+                },
+                "U18": {
+                    "name": "PD21",
+                    "number": "U18",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "U18"
+                    }
+                },
+                "R20": {
+                    "name": "PD22",
+                    "number": "R20",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "R20"
+                    }
+                },
+                "R19": {
+                    "name": "PD23",
+                    "number": "R19",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "R19"
+                    }
+                },
+                "N18": {
+                    "name": "VCC_LVDS0",
+                    "number": "N18",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "N18"
+                    }
+                },
+                "R18": {
+                    "name": "VCC_PD",
+                    "number": "R18",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "R18"
+                    }
+                },
+                "E23": {
+                    "name": "PE0",
+                    "number": "E23",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "E23"
+                    }
+                },
+                "E20": {
+                    "name": "PE1",
+                    "number": "E20",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "E20"
+                    }
+                },
+                "G20": {
+                    "name": "PE2",
+                    "number": "G20",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "G20"
+                    }
+                },
+                "D19": {
+                    "name": "PE3",
+                    "number": "D19",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "D19"
+                    }
+                },
+                "G21": {
+                    "name": "PE4",
+                    "number": "G21",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "G21"
+                    }
+                },
+                "G19": {
+                    "name": "PE5",
+                    "number": "G19",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "G19"
+                    }
+                },
+                "F22": {
+                    "name": "PE6",
+                    "number": "F22",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "F22"
+                    }
+                },
+                "E22": {
+                    "name": "PE7",
+                    "number": "E22",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "E22"
+                    }
+                },
+                "F23": {
+                    "name": "PE8",
+                    "number": "F23",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "F23"
+                    }
+                },
+                "E21": {
+                    "name": "PE9",
+                    "number": "E21",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "E21"
+                    }
+                },
+                "E17": {
+                    "name": "VCC_PE",
+                    "number": "E17",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "E17"
+                    }
+                },
+                "B10": {
+                    "name": "PF0",
+                    "number": "B10",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "B10"
+                    }
+                },
+                "C9": {
+                    "name": "PF1",
+                    "number": "C9",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "C9"
+                    }
+                },
+                "A9": {
+                    "name": "PF2",
+                    "number": "A9",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "A9"
+                    }
+                },
+                "B9": {
+                    "name": "PF3",
+                    "number": "B9",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "B9"
+                    }
+                },
+                "B8": {
+                    "name": "PF4",
+                    "number": "B8",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "B8"
+                    }
+                },
+                "C8": {
+                    "name": "PF5",
+                    "number": "C8",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "C8"
+                    }
+                },
+                "C10": {
+                    "name": "PF6",
+                    "number": "C10",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "C10"
+                    }
+                },
+                "J2": {
+                    "name": "PG0",
+                    "number": "J2",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "J2"
+                    }
+                },
+                "H2": {
+                    "name": "PG1",
+                    "number": "H2",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "H2"
+                    }
+                },
+                "G1": {
+                    "name": "PG2",
+                    "number": "G1",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "G1"
+                    }
+                },
+                "G3": {
+                    "name": "PG3",
+                    "number": "G3",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "G3"
+                    }
+                },
+                "G2": {
+                    "name": "PG4",
+                    "number": "G2",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "G2"
+                    }
+                },
+                "H3": {
+                    "name": "PG5",
+                    "number": "H3",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "H3"
+                    }
+                },
+                "K2": {
+                    "name": "PG6",
+                    "number": "K2",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "K2"
+                    }
+                },
+                "J5": {
+                    "name": "PG7",
+                    "number": "J5",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "J5"
+                    }
+                },
+                "K3": {
+                    "name": "PG8",
+                    "number": "K3",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "K3"
+                    }
+                },
+                "L3": {
+                    "name": "PG9",
+                    "number": "L3",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "L3"
+                    }
+                },
+                "J1": {
+                    "name": "PG10",
+                    "number": "J1",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "J1"
+                    }
+                },
+                "G5": {
+                    "name": "PG11",
+                    "number": "G5",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "G5"
+                    }
+                },
+                "G6": {
+                    "name": "PG12",
+                    "number": "G6",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "G6"
+                    }
+                },
+                "J4": {
+                    "name": "PG13",
+                    "number": "J4",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "J4"
+                    }
+                },
+                "J6": {
+                    "name": "VCC_PG",
+                    "number": "J6",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "J6"
+                    }
+                },
+                "C7": {
+                    "name": "PH0",
+                    "number": "C7",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "C7"
+                    }
+                },
+                "A5": {
+                    "name": "PH1",
+                    "number": "A5",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "A5"
+                    }
+                },
+                "B6": {
+                    "name": "PH2",
+                    "number": "B6",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "B6"
+                    }
+                },
+                "B5": {
+                    "name": "PH3",
+                    "number": "B5",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "B5"
+                    }
+                },
+                "C6": {
+                    "name": "PH4",
+                    "number": "C6",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "C6"
+                    }
+                },
+                "C5": {
+                    "name": "PH5",
+                    "number": "C5",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "C5"
+                    }
+                },
+                "F9": {
+                    "name": "PH6",
+                    "number": "F9",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "F9"
+                    }
+                },
+                "C4": {
+                    "name": "PH7",
+                    "number": "C4",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "C4"
+                    }
+                },
+                "E9": {
+                    "name": "PH8",
+                    "number": "E9",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "E9"
+                    }
+                },
+                "D9": {
+                    "name": "PH9",
+                    "number": "D9",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "D9"
+                    }
+                },
+                "B4": {
+                    "name": "PH10",
+                    "number": "B4",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "B4"
+                    }
+                },
+                "D7": {
+                    "name": "PH11",
+                    "number": "D7",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "D7"
+                    }
+                },
+                "A3": {
+                    "name": "PH12",
+                    "number": "A3",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "A3"
+                    }
+                },
+                "B2": {
+                    "name": "PH13",
+                    "number": "B2",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "B2"
+                    }
+                },
+                "C1": {
+                    "name": "PH14",
+                    "number": "C1",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "C1"
+                    }
+                },
+                "B3": {
+                    "name": "PH15",
+                    "number": "B3",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "B3"
+                    }
+                },
+                "C3": {
+                    "name": "PH16",
+                    "number": "C3",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "C3"
+                    }
+                },
+                "A2": {
+                    "name": "PH17",
+                    "number": "A2",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "A2"
+                    }
+                },
+                "C2": {
+                    "name": "PH18",
+                    "number": "C2",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "C2"
+                    }
+                },
+                "B1": {
+                    "name": "PH19",
+                    "number": "B1",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "B1"
+                    }
+                },
+                "N5": {
+                    "name": "PL0",
+                    "number": "N5",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "N5"
+                    }
+                },
+                "L6": {
+                    "name": "PL1",
+                    "number": "L6",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "L6"
+                    }
+                },
+                "P3": {
+                    "name": "PL2",
+                    "number": "P3",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "P3"
+                    }
+                },
+                "N1": {
+                    "name": "PL3",
+                    "number": "N1",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "N1"
+                    }
+                },
+                "R4": {
+                    "name": "PL4",
+                    "number": "R4",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "R4"
+                    }
+                },
+                "N3": {
+                    "name": "PL5",
+                    "number": "N3",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "N3"
+                    }
+                },
+                "N2": {
+                    "name": "PL6",
+                    "number": "N2",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "N2"
+                    }
+                },
+                "L2": {
+                    "name": "PL7",
+                    "number": "L2",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "L2"
+                    }
+                },
+                "L1": {
+                    "name": "PL8",
+                    "number": "L1",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "L1"
+                    }
+                },
+                "M3": {
+                    "name": "PL9",
+                    "number": "M3",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "M3"
+                    }
+                },
+                "U4": {
+                    "name": "PL10",
+                    "number": "U4",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "U4"
+                    }
+                },
+                "M2": {
+                    "name": "PL11",
+                    "number": "M2",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "M2"
+                    }
+                },
+                "L4": {
+                    "name": "VCC_PL",
+                    "number": "L4",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "L4"
+                    }
+                },
+                "R5": {
+                    "name": "NMI",
+                    "number": "R5",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "R5"
+                    }
+                },
+                "A7": {
+                    "name": "FEL",
+                    "number": "A7",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "A7"
+                    }
+                },
+                "F11": {
+                    "name": "BOOT_SEL",
+                    "number": "F11",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "F11"
+                    }
+                },
+                "B7": {
+                    "name": "JTAG_SEL",
+                    "number": "B7",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "B7"
+                    }
+                },
+                "R6": {
+                    "name": "RESET",
+                    "number": "R6",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "R6"
+                    }
+                },
+                "B11": {
+                    "name": "BOOT_SEL_ADC",
+                    "number": "B11",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "B11"
+                    }
+                },
+                "A11": {
+                    "name": "GPADC1",
+                    "number": "A11",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "A11"
+                    }
+                },
+                "E11": {
+                    "name": "LRADC",
+                    "number": "E11",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "E11"
+                    }
+                },
+                "G22": {
+                    "name": "USB0_DM",
+                    "number": "G22",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "G22"
+                    }
+                },
+                "G23": {
+                    "name": "USB0_DP",
+                    "number": "G23",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "G23"
+                    }
+                },
+                "H22": {
+                    "name": "USB1_DM",
+                    "number": "H22",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "H22"
+                    }
+                },
+                "H23": {
+                    "name": "USB1_DP",
+                    "number": "H23",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "H23"
+                    }
+                },
+                "J20": {
+                    "name": "VCC_USB",
+                    "number": "J20",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "J20"
+                    }
+                },
+                "J18": {
+                    "name": "VDD_USB",
+                    "number": "J18",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "J18"
+                    }
+                },
+                "A22": {
+                    "name": "MCSIA_CKN",
+                    "number": "A22",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "A22"
+                    }
+                },
+                "A21": {
+                    "name": "MCSIA_CKP",
+                    "number": "A21",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "A21"
+                    }
+                },
+                "D21": {
+                    "name": "MCSIA_D0N",
+                    "number": "D21",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "D21"
+                    }
+                },
+                "D22": {
+                    "name": "MCSIA_D0P",
+                    "number": "D22",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "D22"
+                    }
+                },
+                "C22": {
+                    "name": "MCSIA_D1N",
+                    "number": "C22",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "C22"
+                    }
+                },
+                "C23": {
+                    "name": "MCSIA_D1P",
+                    "number": "C23",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "C23"
+                    }
+                },
+                "B21": {
+                    "name": "MCSIA_D2N",
+                    "number": "B21",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "B21"
+                    }
+                },
+                "C21": {
+                    "name": "MCSIA_D2P",
+                    "number": "C21",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "C21"
+                    }
+                },
+                "B22": {
+                    "name": "MCSIA_D3N",
+                    "number": "B22",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "B22"
+                    }
+                },
+                "B23": {
+                    "name": "MCSIA_D3P",
+                    "number": "B23",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "B23"
+                    }
+                },
+                "A19": {
+                    "name": "MCSIB_CKN",
+                    "number": "A19",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "A19"
+                    }
+                },
+                "B19": {
+                    "name": "MCSIB_CKP",
+                    "number": "B19",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "B19"
+                    }
+                },
+                "B20": {
+                    "name": "MCSIB_D0N",
+                    "number": "B20",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "B20"
+                    }
+                },
+                "C20": {
+                    "name": "MCSIB_D0P",
+                    "number": "C20",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "C20"
+                    }
+                },
+                "B18": {
+                    "name": "MCSIB_D1N",
+                    "number": "B18",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "B18"
+                    }
+                },
+                "C18": {
+                    "name": "MCSIB_D1P",
+                    "number": "C18",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "C18"
+                    }
+                },
+                "D17": {
+                    "name": "VCC_MCSI",
+                    "number": "D17",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "D17"
+                    }
+                },
+                "D11": {
+                    "name": "AGND",
+                    "number": "D11",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "D11"
+                    }
+                },
+                "F13": {
+                    "name": "VRA1",
+                    "number": "F13",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "F13"
+                    }
+                },
+                "E13": {
+                    "name": "VRA2",
+                    "number": "E13",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "E13"
+                    }
+                },
+                "D13": {
+                    "name": "AVCC",
+                    "number": "D13",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "D13"
+                    }
+                },
+                "D15": {
+                    "name": "VEE",
+                    "number": "D15",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "D15"
+                    }
+                },
+                "C15": {
+                    "name": "CPVDD",
+                    "number": "C15",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "C15"
+                    }
+                },
+                "E15": {
+                    "name": "CPVEE",
+                    "number": "E15",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "E15"
+                    }
+                },
+                "C13": {
+                    "name": "CPVIN",
+                    "number": "C13",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "C13"
+                    }
+                },
+                "B15": {
+                    "name": "MBIAS",
+                    "number": "B15",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "B15"
+                    }
+                },
+                "B16": {
+                    "name": "HBIAS",
+                    "number": "B16",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "B16"
+                    }
+                },
+                "C11": {
+                    "name": "HP_DET",
+                    "number": "C11",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "C11"
+                    }
+                },
+                "B17": {
+                    "name": "HPOUTFB",
+                    "number": "B17",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "B17"
+                    }
+                },
+                "A17": {
+                    "name": "HPOUTL",
+                    "number": "A17",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "A17"
+                    }
+                },
+                "A16": {
+                    "name": "HPOUTR",
+                    "number": "A16",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "A16"
+                    }
+                },
+                "B14": {
+                    "name": "LINEOUTLN",
+                    "number": "B14",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "B14"
+                    }
+                },
+                "A14": {
+                    "name": "LINEOUTLP",
+                    "number": "A14",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "A14"
+                    }
+                },
+                "A15": {
+                    "name": "MIC_DET",
+                    "number": "A15",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "A15"
+                    }
+                },
+                "A13": {
+                    "name": "MICIN1N",
+                    "number": "A13",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "A13"
+                    }
+                },
+                "B13": {
+                    "name": "MICIN1P",
+                    "number": "B13",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "B13"
+                    }
+                },
+                "A12": {
+                    "name": "MICIN2N",
+                    "number": "A12",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "A12"
+                    }
+                },
+                "B12": {
+                    "name": "MICIN2P",
+                    "number": "B12",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "B12"
+                    }
+                },
+                "T2": {
+                    "name": "X32KIN",
+                    "number": "T2",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "T2"
+                    }
+                },
+                "T3": {
+                    "name": "X32KOUT",
+                    "number": "T3",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "T3"
+                    }
+                },
+                "U3": {
+                    "name": "X32KFOUT",
+                    "number": "U3",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "U3"
+                    }
+                },
+                "P2": {
+                    "name": "RTC_VIO",
+                    "number": "P2",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "P2"
+                    }
+                },
+                "L5": {
+                    "name": "VCC_RTC",
+                    "number": "L5",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "L5"
+                    }
+                },
+                "R2": {
+                    "name": "DXIN",
+                    "number": "R2",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "R2"
+                    }
+                },
+                "R1": {
+                    "name": "DXOUT",
+                    "number": "R1",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "R1"
+                    }
+                },
+                "U1": {
+                    "name": "DXLDO_OUT",
+                    "number": "U1",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "U1"
+                    }
+                },
+                "R3": {
+                    "name": "REFCLK_OUT",
+                    "number": "R3",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "R3"
+                    }
+                },
+                "U2": {
+                    "name": "WREQIN",
+                    "number": "U2",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "U2"
+                    }
+                },
+                "J19": {
+                    "name": "VCC_EFUSE",
+                    "number": "J19",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "J19"
+                    }
+                },
+                "E7": {
+                    "name": "VCC_IO",
+                    "number": "E7",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "E7"
+                    }
+                },
+                "K8": {
+                    "name": "VDD_CPU",
+                    "number": "K8",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "K8"
+                    }
+                },
+                "K9": {
+                    "name": "VDD_CPU",
+                    "number": "K9",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "K9"
+                    }
+                },
+                "L8": {
+                    "name": "VDD_CPU",
+                    "number": "L8",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "L8"
+                    }
+                },
+                "M8": {
+                    "name": "VDD_CPU",
+                    "number": "M8",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "M8"
+                    }
+                },
+                "N8": {
+                    "name": "VDD_CPU",
+                    "number": "N8",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "N8"
+                    }
+                },
+                "P8": {
+                    "name": "VDD_CPUFB",
+                    "number": "P8",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "P8"
+                    }
+                },
+                "N4": {
+                    "name": "VDD_CPUS",
+                    "number": "N4",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "N4"
+                    }
+                },
+                "H12": {
+                    "name": "VDD_SYSFB",
+                    "number": "H12",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "H12"
+                    }
+                },
+                "H13": {
+                    "name": "VDD_SYS",
+                    "number": "H13",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "H13"
+                    }
+                },
+                "H14": {
+                    "name": "VDD_SYS",
+                    "number": "H14",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "H14"
+                    }
+                },
+                "H15": {
+                    "name": "VDD_SYS",
+                    "number": "H15",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "H15"
+                    }
+                },
+                "H16": {
+                    "name": "VDD_SYS",
+                    "number": "H16",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "H16"
+                    }
+                },
+                "J16": {
+                    "name": "VDD_SYS",
+                    "number": "J16",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "J16"
+                    }
+                },
+                "N6": {
+                    "name": "VCC_PLL",
+                    "number": "N6",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "N6"
+                    }
+                },
+                "A1": {
+                    "name": "GND",
+                    "number": "A1",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "A1"
+                    }
+                },
+                "A23": {
+                    "name": "GND",
+                    "number": "A23",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "A23"
+                    }
+                },
+                "AA11": {
+                    "name": "GND",
+                    "number": "AA11",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AA11"
+                    }
+                },
+                "AA13": {
+                    "name": "GND",
+                    "number": "AA13",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AA13"
+                    }
+                },
+                "AA18": {
+                    "name": "GND",
+                    "number": "AA18",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AA18"
+                    }
+                },
+                "AA7": {
+                    "name": "GND",
+                    "number": "AA7",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AA7"
+                    }
+                },
+                "AC1": {
+                    "name": "GND",
+                    "number": "AC1",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AC1"
+                    }
+                },
+                "AC22": {
+                    "name": "GND",
+                    "number": "AC22",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AC22"
+                    }
+                },
+                "AC23": {
+                    "name": "GND",
+                    "number": "AC23",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "AC23"
+                    }
+                },
+                "C17": {
+                    "name": "GND",
+                    "number": "C17",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "C17"
+                    }
+                },
+                "C19": {
+                    "name": "GND",
+                    "number": "C19",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "C19"
+                    }
+                },
+                "H10": {
+                    "name": "GND",
+                    "number": "H10",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "H10"
+                    }
+                },
+                "H11": {
+                    "name": "GND",
+                    "number": "H11",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "H11"
+                    }
+                },
+                "H8": {
+                    "name": "GND",
+                    "number": "H8",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "H8"
+                    }
+                },
+                "H9": {
+                    "name": "GND",
+                    "number": "H9",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "H9"
+                    }
+                },
+                "J10": {
+                    "name": "GND",
+                    "number": "J10",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "J10"
+                    }
+                },
+                "J15": {
+                    "name": "GND",
+                    "number": "J15",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "J15"
+                    }
+                },
+                "J21": {
+                    "name": "GND",
+                    "number": "J21",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "J21"
+                    }
+                },
+                "J3": {
+                    "name": "GND",
+                    "number": "J3",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "J3"
+                    }
+                },
+                "J8": {
+                    "name": "GND",
+                    "number": "J8",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "J8"
+                    }
+                },
+                "J9": {
+                    "name": "GND",
+                    "number": "J9",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "J9"
+                    }
+                },
+                "K10": {
+                    "name": "GND",
+                    "number": "K10",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "K10"
+                    }
+                },
+                "K11": {
+                    "name": "GND",
+                    "number": "K11",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "K11"
+                    }
+                },
+                "K12": {
+                    "name": "GND",
+                    "number": "K12",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "K12"
+                    }
+                },
+                "K13": {
+                    "name": "GND",
+                    "number": "K13",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "K13"
+                    }
+                },
+                "K14": {
+                    "name": "GND",
+                    "number": "K14",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "K14"
+                    }
+                },
+                "K15": {
+                    "name": "GND",
+                    "number": "K15",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "K15"
+                    }
+                },
+                "K16": {
+                    "name": "GND",
+                    "number": "K16",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "K16"
+                    }
+                },
+                "L10": {
+                    "name": "GND",
+                    "number": "L10",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "L10"
+                    }
+                },
+                "L14": {
+                    "name": "GND",
+                    "number": "L14",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "L14"
+                    }
+                },
+                "L15": {
+                    "name": "GND",
+                    "number": "L15",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "L15"
+                    }
+                },
+                "L16": {
+                    "name": "GND",
+                    "number": "L16",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "L16"
+                    }
+                },
+                "L9": {
+                    "name": "GND",
+                    "number": "L9",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "L9"
+                    }
+                },
+                "M10": {
+                    "name": "GND",
+                    "number": "M10",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "M10"
+                    }
+                },
+                "M11": {
+                    "name": "GND",
+                    "number": "M11",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "M11"
+                    }
+                },
+                "M12": {
+                    "name": "GND",
+                    "number": "M12",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "M12"
+                    }
+                },
+                "M13": {
+                    "name": "GND",
+                    "number": "M13",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "M13"
+                    }
+                },
+                "M14": {
+                    "name": "GND",
+                    "number": "M14",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "M14"
+                    }
+                },
+                "M15": {
+                    "name": "GND",
+                    "number": "M15",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "M15"
+                    }
+                },
+                "M16": {
+                    "name": "GND",
+                    "number": "M16",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "M16"
+                    }
+                },
+                "M9": {
+                    "name": "GND",
+                    "number": "M9",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "M9"
+                    }
+                },
+                "N15": {
+                    "name": "GND",
+                    "number": "N15",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "N15"
+                    }
+                },
+                "N16": {
+                    "name": "GND",
+                    "number": "N16",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "N16"
+                    }
+                },
+                "N22": {
+                    "name": "GND",
+                    "number": "N22",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "N22"
+                    }
+                },
+                "N9": {
+                    "name": "GND",
+                    "number": "N9",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "N9"
+                    }
+                },
+                "P10": {
+                    "name": "GND",
+                    "number": "P10",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "P10"
+                    }
+                },
+                "P11": {
+                    "name": "GND",
+                    "number": "P11",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "P11"
+                    }
+                },
+                "P12": {
+                    "name": "GND",
+                    "number": "P12",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "P12"
+                    }
+                },
+                "P13": {
+                    "name": "GND",
+                    "number": "P13",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "P13"
+                    }
+                },
+                "P14": {
+                    "name": "GND",
+                    "number": "P14",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "P14"
+                    }
+                },
+                "P15": {
+                    "name": "GND",
+                    "number": "P15",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "P15"
+                    }
+                },
+                "P16": {
+                    "name": "GND",
+                    "number": "P16",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "P16"
+                    }
+                },
+                "P9": {
+                    "name": "GND",
+                    "number": "P9",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "P9"
+                    }
+                },
+                "R16": {
+                    "name": "GND",
+                    "number": "R16",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "R16"
+                    }
+                },
+                "R21": {
+                    "name": "GND",
+                    "number": "R21",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "R21"
+                    }
+                },
+                "R8": {
+                    "name": "GND",
+                    "number": "R8",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "R8"
+                    }
+                },
+                "U5": {
+                    "name": "GND",
+                    "number": "U5",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "U5"
+                    }
+                },
+                "U9": {
+                    "name": "GND",
+                    "number": "U9",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "U9"
+                    }
+                },
+                "V13": {
+                    "name": "GND",
+                    "number": "V13",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "V13"
+                    }
+                },
+                "V15": {
+                    "name": "GND",
+                    "number": "V15",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "V15"
+                    }
+                },
+                "V17": {
+                    "name": "GND",
+                    "number": "V17",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "V17"
+                    }
+                },
+                "V2": {
+                    "name": "GND",
+                    "number": "V2",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "V2"
+                    }
+                },
+                "V3": {
+                    "name": "GND",
+                    "number": "V3",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "V3"
+                    }
+                },
+                "Y4": {
+                    "name": "GND",
+                    "number": "Y4",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "Y4"
+                    }
+                }
+            }
+        }
+    },
+    "designRule": {
+        "trackPhysics": {
+            "copperThickness1oz": {
+                "name": "copperThickness1oz",
+                "isDefault": true,
+                "unit": "mm",
+                "strokeValue": {
+                    "common": {
+                        "min": 0.127,
+                        "max": 2.54,
+                        "default": 0.254
+                    }
+                }
+            },
+            "copperThickness2oz": {
+                "name": "copperThickness2oz",
+                "isDefault": false,
+                "unit": "mm",
+                "strokeValue": {
+                    "common": {
+                        "min": 0.203,
+                        "max": 2.54,
+                        "default": 0.254
+                    }
+                }
+            }
+        },
+        "netRule": {
+            "GND": {
+                "net": "GND",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            }
+        }
+    },
+    "differentialPair": {},
+    "netClass": {},
+    "equalLengthNetGroup": {},
+    "differentialPairGroups": {}
+}
